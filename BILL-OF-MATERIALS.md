@@ -40,20 +40,7 @@ Enclosure and safety
 - Fasteners (assorted): M3–M5 screws, lock nuts, standoffs for PCB and panels.
 - Vent grille/mesh (1 set): Prevents contact, improves airflow.
 
-Optional smart features
-- Wi‑Fi/BLE interface: Built-in on ESP32 for mobile app control and profiles.
-- RTC module (1 pc): DS3231 for consistent timing across power cycles.
-- EEPROM/flash (optional): Store user presets and calibration.
-- Camera module (1 pc, optional): ESP32-CAM for visual browning estimation.
-- Mobile app or web UI: Simple slider for browning level, start/stop, and safety lock.
 
-Tools and fabrication
-- Sheet metal tools: Shears, brake, deburring tools.
-- Drill and bits: For mounting and ventilation holes.
-- Soldering station: With high-temp tips and heat-shrink tubing.
-- Multimeter and clamp meter: Electrical verification and current monitoring.
-- Thermal camera or IR thermometer: Heater calibration and safety checks.
-- 3D printer (optional): Knobs, non-load-bearing brackets (use high-temp materials or keep far from heat).
 
 Notes for integration and safety
 - Isolation: Keep a dedicated electronics bay thermally isolated from the heater chamber.
