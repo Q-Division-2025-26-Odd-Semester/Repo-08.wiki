@@ -17,3 +17,5 @@
 CIRCUIT DIAGRAM
 <img width="1951" height="876" alt="image" src="https://github.com/user-attachments/assets/fb060d9b-a17c-4cc7-b8e0-06bd0c2d44ea" />
 
+FLOW CHART
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/f21c7c05-26a3-476a-be32-ad8d6e0c5651" />
